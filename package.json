@@ -1,14 +1,66 @@
 {
- "scripts": {
-  "start": "vite"
- },
- "devDependencies": {
-  "autoprefixer": "^10.4.21",
-  "postcss": "^8.5.6",
-  "tailwindcss": "^3.4.18"
- },
- "dependencies": {
-  "feather": "^0.0.5",
-  "feather-icons": "^4.29.2"
- }
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "npx @tailwindcss/cli -i ./style.css -o ./output.css",
+    "watch": "npx @tailwindcss/cli -i ./style.css -o ./output.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.2",
+    "autoprefixer": "^10.5.2",
+    "postcss": "^8.5.16",
+    "tailwindcss": "^4.3.2",
+    "vite": "^8.1.3"
+  },
+  "name": "razorpay",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "baseline-browser-mapping": "^2.10.42",
+    "braces": "^3.0.3",
+    "browserslist": "^4.28.5",
+    "caniuse-lite": "^1.0.30001803",
+    "detect-libc": "^2.1.2",
+    "electron-to-chromium": "^1.5.388",
+    "enhanced-resolve": "^5.21.6",
+    "escalade": "^3.2.0",
+    "fdir": "^6.5.0",
+    "fill-range": "^7.1.1",
+    "fraction.js": "^5.3.4",
+    "graceful-fs": "^4.2.11",
+    "is-extglob": "^2.1.1",
+    "is-glob": "^4.0.3",
+    "is-number": "^7.0.0",
+    "jiti": "^2.7.0",
+    "lightningcss": "^1.32.0",
+    "lightningcss-win32-x64-msvc": "^1.32.0",
+    "magic-string": "^0.30.21",
+    "micromatch": "^4.0.8",
+    "mri": "^1.2.0",
+    "nanoid": "^3.3.12",
+    "node-addon-api": "^7.1.1",
+    "node-releases": "^2.0.50",
+    "picocolors": "^1.1.1",
+    "picomatch": "^4.0.5",
+    "postcss-value-parser": "^4.2.0",
+    "rolldown": "^1.1.4",
+    "source-map-js": "^1.2.1",
+    "tapable": "^2.3.3",
+    "tinyglobby": "^0.2.17",
+    "to-regex-range": "^5.0.1",
+    "tslib": "^2.8.1",
+    "update-browserslist-db": "^1.2.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shivam-coder07/razorpay-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Shivam-coder07/razorpay-project/issues"
+  },
+  "homepage": "https://github.com/Shivam-coder07/razorpay-project#readme",
+  "description": ""
 }

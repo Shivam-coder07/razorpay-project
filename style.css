@@ -1,3 +1,11 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --color-blue: #02042a;
+  --color-lightBlue500: #2b84ea;
+  --color-lightBlue300: #4b94ed;
+  --color-deepBlue: #162f56;
+  --color-greenLight: #61cea6;
+  --color-grayText: #818597;
+  --font-mullish: "Mulish", sans-serif;
+}
